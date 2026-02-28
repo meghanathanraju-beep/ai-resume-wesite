@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Resume Builder | Create Resume in Minutes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      text-align: center;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+
+    .hero {
+      padding: 50px 20px;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      color: #111827;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #555;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+
+    .features {
+      padding: 40px 20px;
+      background: white;
+    }
+
+    .features h3 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .feature-box {
+      margin: 15px auto;
+      max-width: 600px;
+      background: #f9fafb;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    footer {
+      padding: 20px;
+      background: #111827;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>AI Resume Builder</h1>
+  <p>Create Professional Resumes & Cover Letters in Minutes 🚀</p>
+</header>
+
+<section class="hero">
+  <h2>Get Job-Ready with AI</h2>
+  <p>
+    Generate ATS-friendly resumes and personalized cover letters instantly.
+    Supports English & Tamil. Perfect for students and professionals.
+  </p>
+
+  <a href="#" class="btn">Coming Soon</a>
+</section>
+
+<section class="features">
+  <h3>Features</h3>
+
+  <div class="feature-box">
+    ✅ AI Resume Generator
+  </div>
+
+  <div class="feature-box">
+    ✅ AI Cover Letter Creator
+  </div>
+
+  <div class="feature-box">
+    ✅ Tamil & English Support
+  </div>
+
+  <div class="feature-box">
+    ✅ ATS Optimized Format
+  </div>
+
+</section>
+
+<footer>
+  © 2026 AI Resume Builder | Built with ❤️
+</footer>
+
+</body>
+</html>
